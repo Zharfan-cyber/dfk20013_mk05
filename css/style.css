@@ -1,0 +1,82 @@
+
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #212529;
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar-brand {
+    font-size: 22px;
+}
+
+.nav-link:hover {
+    color: #ffffff;
+}
+
+/* Hero Section */
+.hero-section {
+    background-color: #123b70;
+    padding: 70px 20px;
+}
+
+.hero-section h1 {
+    font-size: 36px;
+}
+
+.hero-section p {
+    font-size: 18px;
+}
+
+/* Dashboard Boxes */
+.dashboard-box {
+    transition: transform 0.3s ease;
+}
+
+.dashboard-box:hover {
+    transform: translateY(-5px);
+}
+
+.dashboard-box h5 {
+    font-size: 20px;
+}
+
+/* Responsive Image */
+.responsive-image {
+    max-width: 600px;
+    width: 100%;
+    height: auto;
+}
+
+/* About Section */
+#about p {
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    font-size: 14px;
+}
+
+/* Responsive Styling for Small Screens */
+@media (max-width: 767.98px) {
+
+    .hero-section h1 {
+        font-size: 26px;
+    }
+
+    .hero-section p {
+        font-size: 16px;
+    }
+
+    .dashboard-box h5 {
+        font-size: 18px;
+    }
+
+}
